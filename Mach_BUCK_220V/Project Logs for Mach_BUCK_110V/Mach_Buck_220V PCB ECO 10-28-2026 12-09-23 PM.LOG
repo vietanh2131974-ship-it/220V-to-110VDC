@@ -1,0 +1,19 @@
+Change Component Footprint: Designator=C1 Old Footprint=1KV New Footprint=CN2
+Change Component Footprint: Designator=C4 Old Footprint=1KV New Footprint=CN2
+Change Component Footprint: Designator=C10 Old Footprint=1KV New Footprint=CN2
+Change Component Footprint: Designator=C16 Old Footprint=1KV New Footprint=CN2
+Change Component Footprint: Designator=C17 Old Footprint=1KV New Footprint=CN2
+Change Component Footprint: Designator=C18 Old Footprint=1KV New Footprint=CN2
+Change Component Footprint: Designator=C22 Old Footprint=1KV New Footprint=CN2
+Change Component Footprint: Designator=C25 Old Footprint=1KV New Footprint=CN2
+Change Component Designator: OldDesignator=R? NewDesignator=R7
+Added Component: Designator=Bienap2(BIEN_AP_XUNG _SMALL)
+Added Pin To Net: NetName=C2665_C2 Pin=Bienap2-1
+Added Pin To Net: NetName=NetBienap2_2 Pin=Bienap2-2
+Added Pin To Net: NetName=C2665_C1 Pin=Bienap2-3
+Added Pin To Net: NetName=NetBienap2_4 Pin=Bienap2-4
+Added Pin To Net: NetName=Netbienap1_1 Pin=Bienap2-5
+Added Pin To Net: NetName=NetBienap2_6 Pin=Bienap2-6
+Added Pin To Net: NetName=NetBienap2_7 Pin=Bienap2-7
+Added Pin To Net: NetName=NetBienap2_8 Pin=Bienap2-8
+Added Member To Class: ClassName=Mach_Buck_220VV Member=Component Bienap2 bienapxung

@@ -1,0 +1,8 @@
+Change Component Footprint: Designator=R36 Old Footprint=Tro Vach 1W New Footprint=Tro Vach 1/4W 1k5
+Change Component Footprint: Designator=R37 Old Footprint=Tro Vach 1W New Footprint=Tro Vach 1/4W 1k5
+Change Component Footprint: Designator=R45 Old Footprint=Tro Vach 1W New Footprint=Tro Vach 1/4W 1k5
+Change Component Description : Designator=LED1 Old Description=Led, 3Mm, B. Green, 20Mcd, 568Nm; New Description=Led, 3Mm, B. Green, 20Mcd, 568Nm; |Würth Elektronik 151031VS06000
+Change Component Description : Designator=H1 Old Description=Pcb Mount Barrier Terminal Block, 9.53Mm; New Description=Pcb Mount Barrier Terminal Block, 9.53Mm; |Buchanan Te Connectivity 6PCV-09-006.
+Change Component Library : Designator=R36 Old Library=ThuvienAlitumByVanh.IntLib New Library=Resistor.SchLib
+Change Component Library : Designator=R37 Old Library=ThuvienAlitumByVanh.IntLib New Library=Resistor.SchLib
+Change Component Library : Designator=R45 Old Library=ThuvienAlitumByVanh.IntLib New Library=Resistor.SchLib

@@ -1,0 +1,16 @@
+Removed Pin From Net: NetName=NetC5_1 Pin=D1-1
+Removed Pin From Net: NetName=NetC3_2 Pin=D1-2
+Removed Pin From Net: NetName=NetC3_1 Pin=D1-3
+Removed Pin From Net: NetName=N Pin=F1-1
+Removed Pin From Net: NetName=NetC2_2 Pin=F1-2
+Removed Member From Class: ClassName=Mach_Buck_220VV Member=D1
+Added Component: Designator=D?(DIODE BRIDGE(FLAT) BIG)
+Added Pin To Net: NetName=NetC5_1 Pin=D?-1
+Added Pin To Net: NetName=NetC3_2 Pin=D?-2
+Added Pin To Net: NetName=NetC3_1 Pin=D?-3
+Added Pin To Net: NetName=NetC2_2 Pin=F1-1
+Added Pin To Net: NetName=N Pin=F1-2
+Added Pin To Net: NetName=NetD?_4 Pin=D?-4
+Added Pin To Net: NetName=NetD?_4 Pin=R8-2
+Added Net: Name=NetD?_4
+Added Member To Class: ClassName=Mach_Buck_220VV Member=Component D? KBJ1510

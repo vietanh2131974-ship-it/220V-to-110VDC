@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=NetBienap2_8 Pin=R5-1
+Removed Pin From Net: NetName=NetD2_1 Pin=R5-2
+Added Pin To Net: NetName=NetD2_1 Pin=R5-1
+Added Pin To Net: NetName=NetBienap2_8 Pin=R5-2

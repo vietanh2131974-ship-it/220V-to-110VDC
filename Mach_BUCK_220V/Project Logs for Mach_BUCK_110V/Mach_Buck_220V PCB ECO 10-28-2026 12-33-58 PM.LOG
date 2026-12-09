@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=NetC2_2 Pin=F1-1
+Removed Pin From Net: NetName=N Pin=F1-2
+Added Pin To Net: NetName=N Pin=F1-1
+Added Pin To Net: NetName=NetC2_2 Pin=F1-2
+Added Member To Class: ClassName=Mach_Buck_220VV Member=Component C1 2.2nF 1KV
+Added Member To Class: ClassName=Mach_Buck_220VV Member=Component C4 2.2nF 1KV
+Added Member To Class: ClassName=Mach_Buck_220VV Member=Component C16 2.2nF 1KV
+Added Member To Class: ClassName=Mach_Buck_220VV Member=Component C17 2.2nF 1KV
+Added Member To Class: ClassName=Mach_Buck_220VV Member=Component C18 2.2nF 1KV

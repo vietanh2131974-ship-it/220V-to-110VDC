@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=GND Pin=H9-
+Removed Pin From Net: NetName=GND Pin=H9-
+Removed Pin From Net: NetName=GND Pin=H9-
+Removed Pin From Net: NetName=GND Pin=H9-
+Removed Pin From Net: NetName=GND Pin=H9-
+Removed Pin From Net: NetName=GND Pin=H9-
+Removed Pin From Net: NetName=GND Pin=H9-
+Removed Pin From Net: NetName=GND Pin=H9-
+Removed Pin From Net: NetName=GND Pin=H9-
+Removed Member From Class: ClassName=Mach_Buck_220VV Member=H5
+Removed Member From Class: ClassName=Mach_Buck_220VV Member=H6
+Removed Member From Class: ClassName=Mach_Buck_220VV Member=H9
+Change Component Description : Designator=LED1 Old Description=Led, 3Mm, B. Green, 20Mcd, 568Nm; New Description=Led, 3Mm, B. Green, 20Mcd, 568Nm; |Würth Elektronik 151031VS06000
+Change Component Description : Designator=H1 Old Description=Pcb Mount Barrier Terminal Block, 9.53Mm; New Description=Pcb Mount Barrier Terminal Block, 9.53Mm; |Buchanan Te Connectivity 6PCV-09-006.
